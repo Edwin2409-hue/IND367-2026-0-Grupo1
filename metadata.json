@@ -1,0 +1,5 @@
+{
+  "name": "Goya Cash - Gestión de Caja Chica",
+  "description": "Sistema integral para el control, registro y análisis de gastos de caja chica con detección de patrones y alertas de riesgo.",
+  "requestFramePermissions": []
+}
